@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<base href="../app/src/main/assets/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src blob:">
+<title>MT24 Anesis</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../../../../web/wide.css">
+<link rel="stylesheet" href="../../../../web/install.css">
+<link rel="manifest" href="../../../../web/app.webmanifest">
+<link rel="icon" href="../../../../web/icon-192.png">
+<meta name="theme-color" content="#061127">
+<script type="module" src="../../../../web/computer.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title" dir="auto"></h1>
+    <p id="artist" dir="auto"></p>
+  </header>
+
+  <div class="dial">
+    <canvas id="emblem" role="img" aria-label="The Anesis emblem. The lines on the ring show the sound: faint before, bright after. Tap to play or pause, hold to hear the original."></canvas>
+    <input id="seek" class="unseen" type="range" min="0" max="100" value="0" aria-label="Position in the song">
+    <p id="times"><span id="elapsed"></span><span id="length"></span></p>
+  </div>
+  <p id="reading" role="status"></p>
+
+  <div id="player">
+    <div class="transport">
+      <button id="shuffle" class="order" aria-pressed="false" aria-label="Shuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3.5l8.5 10h4M4 17h3.5l2.7-3.2M13.3 10.2 16 7h4M17.5 4.5 20 7l-2.5 2.5M17.5 14.5 20 17l-2.5 2.5"/></svg></button>
+      <button id="previous" aria-label="Previous song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h2v12H6zM19 6v12l-9-6z"/></svg></button>
+      <button id="toggle" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="when-paused" d="M8 5.2v13.6L19 12z"/><path class="when-playing" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+      <button id="next" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6h2v12h-2zM5 6l9 6-9 6z"/></svg></button>
+      <button id="repeat" class="order" aria-pressed="false" aria-label="Repeat this song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5V10a3 3 0 0 1 3-3h13M17.5 4.5 20 7l-2.5 2.5M20 12.5V14a3 3 0 0 1-3 3H4M6.5 14.5 4 17l2.5 2.5M11.2 11l1.3-.9V14"/></svg></button>
+    </div>
+
+    <fieldset>
+      <legend class="unseen">Listening mode</legend>
+      <label><input type="radio" name="mode" value="comfort"><span>Comfort</span></label>
+      <label><input type="radio" name="mode" value="warm"><span>Warm</span></label>
+      <label><input type="radio" name="mode" value="calm"><span>Calm</span></label>
+      <label><input type="radio" name="mode" value="night"><span>Night</span></label>
+    </fieldset>
+    <p id="about"></p>
+
+    <label class="row" for="softness"><span>Softness</span><input id="softness" type="range" min="0" max="100" step="5"></label>
+
+    <div class="row ears">
+      <p><span id="headphones"></span><small id="calibrated"></small></p>
+      <button id="calibrate">Calibrate</button>
+    </div>
+
+    <button id="open-songs">Songs <span id="count"></span></button>
+  </div>
+
+  <section id="calibration" aria-labelledby="range" hidden>
+    <h2><span id="range"></span> <small id="step"></small></h2>
+    <p id="guide"></p>
+    <div class="sides"><span>Left</span><input id="difference" type="range" min="-15" max="15" step="0.5" aria-labelledby="range"><span>Right</span></div>
+    <p id="lowered" role="status"></p>
+    <div class="answers"><button id="back"></button><button id="forward"></button></div>
+    <button id="forget" class="quiet">Remove this calibration</button>
+  </section>
+</main>
+
+<dialog id="library" aria-labelledby="library-heading" closedby="any">
+  <div class="sheet-head"><h2 id="library-heading">Songs</h2><form method="dialog"><button class="quiet">Close</button></form></div>
+  <p id="empty"></p>
+  <button id="allow">Allow access to music</button>
+  <ul id="songs"></ul>
+  <button id="unhide" class="quiet"></button>
+  <footer><a href="https://mt24elenkosmos.github.io/"><img src="elenkosmos.webp" width="720" height="100" alt="MT24 Elenkosmos"></a><p>Free and open source</p></footer>
+</dialog>
+<aside id="install" hidden><p><b>Keep Anesis on this computer.</b> Its own window, and no internet needed.</p><button>Install</button><button>Not now</button></aside>
+<script src="../../../../web/install.js"></script>
+</body>
+</html>

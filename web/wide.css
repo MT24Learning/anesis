@@ -1,0 +1,15 @@
+/* A computer's window: the emblem on the left, as large as the window allows, and the player beside it. */
+input[type="range"]::-moz-range-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, #6482b5 var(--from), var(--cyan) var(--from) var(--to), #6482b5 var(--to)); }
+input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; border-radius: 50%; background: var(--text); }
+button:hover, .song:hover b { color: var(--cyan); } #toggle:hover, #allow:hover, #forward:hover { color: var(--ink); }
+#other { width: 100%; }
+@media (min-width: 48rem) and (min-height: 30rem) {
+  main { max-width: 76rem; height: 100dvh; padding: 1.5rem 3rem; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(20rem, 26rem); grid-template-rows: 1fr auto auto auto 1fr; column-gap: clamp(2rem, 5vw, 5rem); }
+  .dial, main:has(#calibration:not([hidden])) .dial { grid-area: 1 / 1 / -1 / 2; height: 100%; min-height: 0; }
+  header { grid-area: 2 / 2; } h1 { font-size: 2rem; line-height: 1.4; } #artist { font-size: 1.125rem; }
+  #reading { grid-area: 3 / 2; text-align: left; padding-block: 0.75rem 0.5rem; }
+  #player { grid-area: 4 / 2; } #calibration { grid-area: 3 / 2 / 5 / 3; align-content: start; }
+  .transport { padding-inline: 0; } .row { min-height: 54px; }
+  #times { inset: auto 0 0; margin: 0; height: auto; }
+  dialog { max-width: 34rem; max-height: 80dvh; margin: auto; border-radius: 20px; }
+}

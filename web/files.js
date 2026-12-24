@@ -1,0 +1,2 @@
+self.VERSION = 'aebc2c717c1f';
+self.FILES = ['./', 'index.html', 'computer.js', 'tags.js', 'wide.css', 'install.js', 'install.css', 'app.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-full.png', '../app/src/main/assets/app.js', '../app/src/main/assets/elenkosmos.webp', '../app/src/main/assets/emblem.js', '../app/src/main/assets/fonts-OFL.txt', '../app/src/main/assets/readex-arabic.woff2', '../app/src/main/assets/sound.js', '../app/src/main/assets/space-grotesk.woff2', '../app/src/main/assets/style.css'];

@@ -1,0 +1,7 @@
+/* The offer to install. Phones have the Android app, so it is only made in wide windows. */
+#install { position: fixed; z-index: 9; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 8px; max-width: min(27rem, 100vw - 32px); padding: 10px 10px 10px 18px; background: #061127; color: #fff; font-size: .9375rem; line-height: 1.35; }
+#install[hidden] { display: none; }
+#install p { flex: 1; margin: 0; }
+#install button { flex: none; min-height: 44px; padding: 0 16px; border: 0; background: #22e6d4; color: #061127; font: inherit; font-weight: 700; cursor: pointer; }
+#install button + button { padding: 0 10px; background: none; color: #c4d0e4; font-weight: 500; }
+@media (max-width: 40rem), print { #install { display: none; } }
