@@ -4,7 +4,7 @@ A music player for Android and computers that is easy on the ears. It finds the 
 
 **Page, with the app's own sound engine to try:** https://mt24learning.github.io/anesis/
 
-![The Anesis emblem beside the words: Music your ears can rest in](site/og-image.png)
+![Anesis as a planet: a sound wave goes round it, jagged where it arrives and even where it leaves](site/cover.jpg)
 
 *Anesis* (ἄνεσις) is Greek for easing and rest.
 
